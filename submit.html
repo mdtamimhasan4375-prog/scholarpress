@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit a manuscript — ScholarPress</title><meta name="description" content="Submit your manuscript to any ScholarPress journal in four guided steps.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="submit">
+<header class="site"><div class="nav">
+<a class="logo" href="index.html"><span class="mark">🎓</span>Scholar<em>Press</em></a>
+<button class="icon-btn" id="burger" aria-label="Open menu">☰</button>
+<nav class="links"><a href="index.html" data-nav="index">Home</a><a href="journals.html" data-nav="journals">Journals</a><a href="articles.html" data-nav="articles">Articles</a><a href="submit.html" data-nav="submit">Submit</a><a href="review.html" data-nav="review">Peer review</a><a href="pricing.html" data-nav="pricing">Plans</a></nav>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle dark theme">🌙</button>
+<div id="authArea"></div>
+</div></header>
+<main>
+<section class="block"><div class="wrap" style="max-width:880px">
+<span class="eyebrow">Author submission</span><h1>Submit your manuscript</h1>
+<p class="lead">Four short steps. Your draft saves as you go, charges are payable only after acceptance, and you can track every editorial stage in your dashboard.</p>
+<div id="submitWrap">
+<div class="wiz-steps" id="wizSteps"><span>1 · Journal &amp; title</span><span>2 · Abstract</span><span>3 · Files &amp; declarations</span><span>4 · Review &amp; submit</span></div>
+<div class="progress" style="margin-bottom:20px"><i id="wizBar" style="width:25%"></i></div>
+<div class="form-card">
+<div class="wiz-pane" data-step="1"><div class="fgrid">
+<div class="full"><label for="sJournal">Journal</label><select id="sJournal"></select></div>
+<div class="full"><label for="sTitle">Manuscript title</label><input id="sTitle" placeholder="A clear, specific title — no abbreviations"></div>
+<div><label for="sAuthors">Authors (comma separated)</label><input id="sAuthors" placeholder="Your Name, Co-author Name"></div>
+<div><label for="sType">Article type</label><select id="sType"><option value="">Choose…</option><option>Research article</option><option>Review article</option><option>Field report</option><option>Technical note</option><option>Policy analysis</option><option>Case report</option></select></div>
+</div></div>
+<div class="wiz-pane" data-step="2" style="display:none"><div class="fgrid">
+<div class="full"><label for="sAbstract">Abstract</label><textarea id="sAbstract" rows="7" placeholder="Background, methods, key results and what they mean — at least 40 words."></textarea><div class="meta" id="absCount">0 / 40+ words</div></div>
+<div class="full"><label for="sKeywords">Keywords (at least 3, comma separated)</label><input id="sKeywords" placeholder="e.g. dengue, CRISPR, host factors"></div>
+<div class="full"><label for="sCover">Cover letter to the editor (optional)</label><textarea id="sCover" rows="3" placeholder="Why this journal, why now, and anything the editor should know."></textarea></div>
+</div></div>
+<div class="wiz-pane" data-step="3" style="display:none"><div class="fgrid">
+<div><label for="sFile">Manuscript file</label><input type="file" id="sFile" accept=".doc,.docx,.pdf,.tex"></div>
+<div><label for="sFileName">…or type the file name</label><input id="sFileName" placeholder="manuscript-v1.docx"></div>
+<div class="full checkrow" style="flex-direction:column;align-items:flex-start;gap:12px">
+<label><input type="checkbox" id="sEthics"> This work is original, is not under review elsewhere, and ethics approval was obtained where required.</label>
+<label><input type="checkbox" id="sData"> Data and code availability are stated in the manuscript, or a reason is given.</label>
+<label><input type="checkbox" id="sWaiver"> I request a full article-charge waiver (decided with the editorial decision; never affects review).</label>
+</div>
+</div></div>
+<div class="wiz-pane" data-step="4" style="display:none">
+<h3>Check everything before you submit</h3>
+<div id="summaryBox"></div>
+<p class="meta">By submitting you agree to double-anonymous peer review and, if accepted, publication under CC BY 4.0 for open-access journals.</p>
+</div>
+<p class="err" id="wizErr"></p>
+<div class="actions" style="justify-content:space-between">
+<button class="btn ghost" id="wizBack">← Back</button>
+<span style="display:flex;gap:8px"><button class="btn ghost" id="wizSave">Save draft</button>
+<button class="btn" id="wizNext">Continue →</button></span>
+</div>
+</div></div>
+</div></section></main>
+<footer class="site"><div class="foot">
+<div><h4>🎓 ScholarPress</h4><p>Twelve peer-reviewed journals from South Asia to the world — open access, honest timelines, and article charges with real waivers.</p>
+<p>📍 Level 6, 28 Dilkusha C/A, Dhaka 1000<br>📞 <a href="tel:+8801700000000" style="display:inline">+880 1700-000000</a><br>✉️ <a href="mailto:editorial@scholarpress.org" style="display:inline">editorial@scholarpress.org</a></p></div>
+<div><h4>Journals</h4><a href="journals.html">All 12 journals</a><a href="journals.html?field=Medicine%20%26%20Health">Medicine &amp; Health</a><a href="journals.html?field=Computer%20Science">Computer Science</a><a href="journals.html?field=Environment">Environment</a><a href="compare.html">Compare journals</a></div>
+<div><h4>Authors &amp; reviewers</h4><a href="submit.html">Submit a manuscript</a><a href="review.html">Peer review hub</a><a href="dashboard.html">My dashboard</a><a href="pricing.html">Plans &amp; charges</a><a href="faq.html">Author FAQ</a></div>
+<div><h4>New issues, first</h4><p>One email every Monday with new articles, special-issue calls and deadline reminders. No spam, ever.</p>
+<form class="nl" id="newsletterForm"><input type="email" name="email" aria-label="Email address" autocomplete="email" placeholder="you@university.edu"><button class="btn small gold" type="submit">Join</button></form>
+<p style="margin-top:16px"><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="login.html">Log in</a><a href="signup.html">Create account</a></p></div>
+</div><div class="foot-bottom">© 2026 ScholarPress Academic Publishing Ltd. · Dhaka, Bangladesh · Open-access articles under CC BY 4.0 · Article charges payable only after acceptance.</div></footer>
+<script src="app.js"></script></body></html>

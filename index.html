@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open-access research journals — ScholarPress</title><meta name="description" content="ScholarPress publishes 12 peer-reviewed journals with open access, fast decisions and fair article charges.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="index">
+<header class="site"><div class="nav">
+<a class="logo" href="index.html"><span class="mark">🎓</span>Scholar<em>Press</em></a>
+<button class="icon-btn" id="burger" aria-label="Open menu">☰</button>
+<nav class="links"><a href="index.html" data-nav="index">Home</a><a href="journals.html" data-nav="journals">Journals</a><a href="articles.html" data-nav="articles">Articles</a><a href="submit.html" data-nav="submit">Submit</a><a href="review.html" data-nav="review">Peer review</a><a href="pricing.html" data-nav="pricing">Plans</a></nav>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle dark theme">🌙</button>
+<div id="authArea"></div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><span class="eyebrow">Peer-reviewed · Open access · Est. 2016</span>
+<h1>Research that reaches <span style="color:var(--burg)">every reader,</span> everywhere.</h1>
+<p class="lead">ScholarPress publishes twelve journals across medicine, computing, environment, humanities and more — double-anonymous review, a median first decision in about five weeks, and article charges with full waivers where they are needed.</p>
+<form class="searchbar" id="heroSearch">
+<div><label for="hsQ">Search articles, authors, keywords</label><input id="hsQ" placeholder="e.g. dengue, monsoon, Bangla NLP" autocomplete="off"></div>
+<div><label for="hsField">Field</label><select id="hsField"><option value="">All fields</option></select></div>
+<div><label for="hsType">Looking for</label><select id="hsType"><option value="articles">Articles</option><option value="journals">Journals</option></select></div>
+<div style="align-self:end"><button class="btn" type="submit" style="width:100%">Search 🔍</button></div>
+</form>
+<p class="meta" style="margin-top:14px">🎉 Authors: use promo <b>SCHOLAR20</b> for 20% off Author Plus — and 25% off every article charge.</p></div>
+<div class="hero-card"><img class="hero-img" src="images/hero.jpg" alt="Researchers reading in a wood-panelled university library">
+<div class="hero-badge">📚 12 journals · 4,800+ articles<br><span>read in 140+ countries last year</span></div></div>
+</div></section>
+
+<section class="block"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">Where will you publish?</span><h2>Highest-impact journals</h2></div>
+<a class="btn ghost" href="journals.html">See all 12 journals →</a></div>
+<div class="grid" id="featuredJournals"></div></div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">Fresh from peer review</span><h2>Latest articles</h2></div>
+<a class="btn ghost" href="articles.html">Browse all articles →</a></div>
+<div id="latestArticles"></div></div></section>
+
+<section class="block" style="background:var(--paper);border-block:1px solid var(--line)"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">From submission to DOI</span><h2>How publishing with us works</h2></div></div>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Submit in minutes</h3><p>A four-step wizard checks your title, abstract, keywords and declarations as you go. Drafts save automatically — finish whenever you are ready.</p></div>
+<div class="step"><div class="num">2</div><h3>Double-anonymous review</h3><p>At least two independent reviewers score originality, methodology, clarity and significance. Median first decision: about five weeks.</p></div>
+<div class="step"><div class="num">3</div><h3>Revise with guidance</h3><p>Structured reviewer comments and an editor's summary tell you exactly what to change. Most revised papers are decided within three weeks.</p></div>
+<div class="step"><div class="num">4</div><h3>Published open access</h3><p>Your article goes live under CC BY 4.0 with a DOI, citation export and reading alerts. Charges are payable only after acceptance.</p></div>
+</div></div></section>
+
+<section class="block"><div class="wrap">
+<div class="stats">
+<div class="stat"><b data-count="12">0</b>Peer-reviewed journals</div>
+<div class="stat"><b data-count="4800" data-suffix="+">0</b>Articles published</div>
+<div class="stat"><b data-count="35">0</b>Median days to 1st decision</div>
+<div class="stat"><b data-count="140" data-suffix="+">0</b>Countries reading us</div>
+</div></div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">Calls for papers</span><h2>Special issues open now</h2></div></div>
+<div class="grid" id="callsGrid"></div></div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="banner"><img src="images/conference.jpg" alt="A researcher presenting findings at an academic conference">
+<div class="over"><div><h2 style="color:#fff">Your next paper deserves readers</h2>
+<p style="max-width:56ch">Open access means a clinician in Khulna, a teacher in Rajshahi and a policymaker in Nairobi can all read your work the day it publishes — no paywall, no waiting.</p>
+<a class="btn gold" href="submit.html">Submit your manuscript</a></div></div></div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">Browse by discipline</span><h2>Fields we publish</h2></div></div>
+<div class="grid" id="fieldGrid"></div></div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head" style="justify-content:center;text-align:center"><div><span class="eyebrow">Editors &amp; authors</span><h2>Trusted by the research community</h2></div></div>
+<div class="review" id="homeReview"></div>
+<div style="text-align:center;margin-top:18px;display:flex;gap:10px;justify-content:center">
+<button class="btn small ghost" id="revPrev">← Previous</button><button class="btn small ghost" id="revNext">Next story →</button></div>
+</div></section></main>
+<footer class="site"><div class="foot">
+<div><h4>🎓 ScholarPress</h4><p>Twelve peer-reviewed journals from South Asia to the world — open access, honest timelines, and article charges with real waivers.</p>
+<p>📍 Level 6, 28 Dilkusha C/A, Dhaka 1000<br>📞 <a href="tel:+8801700000000" style="display:inline">+880 1700-000000</a><br>✉️ <a href="mailto:editorial@scholarpress.org" style="display:inline">editorial@scholarpress.org</a></p></div>
+<div><h4>Journals</h4><a href="journals.html">All 12 journals</a><a href="journals.html?field=Medicine%20%26%20Health">Medicine &amp; Health</a><a href="journals.html?field=Computer%20Science">Computer Science</a><a href="journals.html?field=Environment">Environment</a><a href="compare.html">Compare journals</a></div>
+<div><h4>Authors &amp; reviewers</h4><a href="submit.html">Submit a manuscript</a><a href="review.html">Peer review hub</a><a href="dashboard.html">My dashboard</a><a href="pricing.html">Plans &amp; charges</a><a href="faq.html">Author FAQ</a></div>
+<div><h4>New issues, first</h4><p>One email every Monday with new articles, special-issue calls and deadline reminders. No spam, ever.</p>
+<form class="nl" id="newsletterForm"><input type="email" name="email" aria-label="Email address" autocomplete="email" placeholder="you@university.edu"><button class="btn small gold" type="submit">Join</button></form>
+<p style="margin-top:16px"><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="login.html">Log in</a><a href="signup.html">Create account</a></p></div>
+</div><div class="foot-bottom">© 2026 ScholarPress Academic Publishing Ltd. · Dhaka, Bangladesh · Open-access articles under CC BY 4.0 · Article charges payable only after acceptance.</div></footer>
+<script src="app.js"></script></body></html>
